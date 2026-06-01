@@ -1,0 +1,18 @@
+# Composer dependencies (rebuilt at deploy time via `composer install`)
+/vendor/
+
+# Sensitive config — never commit to a public repo
+web/sites/*/settings*.php
+web/sites/*/services*.yml
+
+# User-generated content
+web/sites/*/files
+web/sites/*/private
+web/sites/simpletest
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
